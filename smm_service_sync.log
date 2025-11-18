@@ -1,0 +1,194 @@
+[2025-11-17 00:25:38] --- Service Sync Started ---
+[2025-11-17 00:25:38]    - Using Currency Rate: 1 USD = 280 PKR
+[2025-11-17 00:25:38] -> Syncing Provider: Demo Provider (ID: 1)
+[2025-11-17 00:25:38]    - Provider Profit Margin set to: 50%
+[2025-11-17 00:25:41]    -> 0 New, 371 Updated, 0 Deactivated.
+[2025-11-17 00:25:41] --- Service Sync Complete (Summary: New: 0, Updated: 371, Removed/Deactivated: 0) ---
+[2025-11-17 00:41:05] --- Service Sync Started ---
+[2025-11-17 00:41:05]    - Using Currency Rate: 1 USD = 280 PKR
+[2025-11-17 00:41:05] -> Syncing Provider: Demo Provider (ID: 1)
+[2025-11-17 00:41:05]    - Provider Profit Margin set to: 50%
+[2025-11-17 00:41:09]    -> 0 New, 371 Updated, 0 Deactivated.
+[2025-11-17 00:41:09] --- Service Sync Complete (Summary: New: 0, Updated: 371, Removed/Deactivated: 0) ---
+[2025-11-17 00:41:33] --- Service Sync Started ---
+[2025-11-17 00:41:33]    - Using Currency Rate: 1 USD = 280 PKR
+[2025-11-17 00:41:33] -> Syncing Provider: Demo Provider (ID: 1)
+[2025-11-17 00:41:33]    - Provider Profit Margin set to: 50%
+[2025-11-17 00:41:38]    -> 0 New, 371 Updated, 0 Deactivated.
+[2025-11-17 00:41:38] --- Service Sync Complete (Summary: New: 0, Updated: 371, Removed/Deactivated: 0) ---
+[2025-11-17 02:25:26] --- Service Sync Started ---
+[2025-11-17 02:25:26]    - Using Currency Rate: 1 USD = 280 PKR
+[2025-11-17 02:25:26] -> Syncing Provider: Demo Provider (ID: 1)
+[2025-11-17 02:25:26]    - Provider Profit Margin set to: 50%
+[2025-11-17 02:25:30]    -> 0 New, 371 Updated, 0 Deactivated.
+[2025-11-17 02:25:30] --- Service Sync Complete (Summary: New: 0, Updated: 371, Removed/Deactivated: 0) ---
+Service Sync Cron started at 2025-11-17 02:35:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 02:35:03
+
+Service Sync Cron started at 2025-11-17 02:36:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 02:36:03
+
+Service Sync Cron started at 2025-11-17 02:37:01
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 02:37:03
+
+Service Sync Cron started at 2025-11-17 08:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 08:00:05
+
+Service Sync Cron started at 2025-11-17 09:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 09:00:04
+
+Service Sync Cron started at 2025-11-17 10:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 10:00:09
+
+Service Sync Cron started at 2025-11-17 11:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 11:00:09
+
+Service Sync Cron started at 2025-11-17 12:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 12:00:07
+
+Service Sync Cron started at 2025-11-17 13:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 13:00:08
+
+Service Sync Cron started at 2025-11-17 14:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 14:00:03
+
+Service Sync Cron started at 2025-11-17 15:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 15:00:06
+
+Service Sync Cron started at 2025-11-17 16:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 16:00:03
+
+Service Sync Cron started at 2025-11-17 17:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 17:00:10
+
+Service Sync Cron started at 2025-11-17 18:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 18:00:09
+
+Service Sync Cron started at 2025-11-17 19:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 19:00:10
+
+Service Sync Cron started at 2025-11-17 20:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 20:00:04
+
+Service Sync Cron started at 2025-11-17 21:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 21:00:04
+
+Service Sync Cron started at 2025-11-17 22:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 22:00:03
+
+Service Sync Cron started at 2025-11-17 23:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-17 23:00:04
+
+Service Sync Cron started at 2025-11-18 00:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 00:00:03
+
+Service Sync Cron started at 2025-11-18 01:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 01:00:10
+
+Service Sync Cron started at 2025-11-18 02:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 02:00:03
+
+Service Sync Cron started at 2025-11-18 03:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 03:00:08
+
+Service Sync Cron started at 2025-11-18 04:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 04:00:07
+
+Service Sync Cron started at 2025-11-18 05:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 05:00:07
+
+Service Sync Cron started at 2025-11-18 06:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 06:00:06
+
+Service Sync Cron started at 2025-11-18 07:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 07:00:04
+
+Service Sync Cron started at 2025-11-18 08:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 08:00:06
+
+Service Sync Cron started at 2025-11-18 09:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 09:00:03
+
+Service Sync Cron started at 2025-11-18 10:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 10:00:04
+
+Service Sync Cron started at 2025-11-18 11:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 11:00:05
+
+Service Sync Cron started at 2025-11-18 12:00:02
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 12:00:03
+
+Service Sync Cron started at 2025-11-18 13:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 13:00:05
+
+Service Sync Cron started at 2025-11-18 14:00:03
+Fetched 371 services from provider.
+CRITICAL ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'service_type' in 'SET'
+Cron finished at 2025-11-18 14:00:06
+
